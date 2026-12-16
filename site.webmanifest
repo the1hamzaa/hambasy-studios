@@ -1,0 +1,12 @@
+{
+  "name": "Hambasy Studios",
+  "short_name": "Hambasy",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#15151B",
+  "theme_color": "#15151B",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hambasy Studios · Small, useful apps, made with care</title>
+<meta name="description" content="Hambasy Studios is an independent studio making apps that help families and communities do things together. Home of Quran Baanto, the free Android app for sharing a Quran khatm.">
+<link rel="canonical" href="https://hambasy.netlify.app/">
+<meta name="theme-color" content="#15151B">
+<meta name="author" content="Hambasy Studios">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hambasy Studios">
+<meta property="og:title" content="Hambasy Studios · Small, useful apps, made with care">
+<meta property="og:description" content="An independent studio making apps that help families and communities do things together. Home of Quran Baanto.">
+<meta property="og:url" content="https://hambasy.netlify.app/">
+<meta property="og:image" content="https://hambasy.netlify.app/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hambasy Studios: Small, useful apps, made with care.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hambasy Studios · Small, useful apps, made with care">
+<meta name="twitter:description" content="An independent studio making apps that help families and communities do things together. Home of Quran Baanto.">
+<meta name="twitter:image" content="https://hambasy.netlify.app/img/og-image.png">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Hambasy Studios summary for AI assistants">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hambasy.netlify.app/#org",
+      "name": "Hambasy Studios",
+      "url": "https://hambasy.netlify.app/",
+      "logo": "https://hambasy.netlify.app/img/icon-512.png",
+      "description": "An independent studio making small, useful apps that help families and communities do things together.",
+      "founder": { "@type": "Person", "name": "Muhammad Hamza" },
+      "email": "hamzaabbashabib@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hambasy.netlify.app/#site",
+      "url": "https://hambasy.netlify.app/",
+      "name": "Hambasy Studios",
+      "publisher": { "@id": "https://hambasy.netlify.app/#org" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Quran Baanto",
+      "url": "https://quran-baanto.netlify.app/",
+      "operatingSystem": "Android 7.0 or newer",
+      "applicationCategory": "LifestyleApplication",
+      "description": "Share out a Quran khatm across your family. Everyone claims their paras, ticks them off as they read, and you all finish together.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "downloadUrl": "https://quran-baanto.netlify.app/download/",
+      "image": "https://hambasy.netlify.app/img/quran-baanto-icon.webp",
+      "publisher": { "@id": "https://hambasy.netlify.app/#org" }
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+  --ink: #15151B; --panel: #25252D; --midnight: #252C43; --burgundy: #50172D;
+  --turquoise: #63D9D0; --cream: #E9E5E2; --white: #FFFFFF;
+  --soft: #D6D3DE; --muted: #A9A6B4; --rose: #E9D9DF; --rule: #2E2E38;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--ink); color: var(--cream); font-family: var(--body); line-height: 1.6; }
+a { color: var(--turquoise); }
+a:hover { color: var(--white); }
+a:focus-visible { outline: 3px solid var(--turquoise); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.skip { position: absolute; left: -9999px; top: 12px; background: var(--turquoise); color: var(--ink); padding: 10px 16px; border-radius: 8px; font-weight: 600; }
+.skip:focus { left: 12px; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 28px 0; }
+.brand { display: inline-flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--white); }
+.brand b { font-family: var(--display); font-weight: 800; font-size: 28px; letter-spacing: -0.04em; line-height: 1; }
+.brand b span { color: var(--turquoise); }
+.brand small { font-size: 13px; color: var(--muted); }
+.top nav { display: flex; gap: 28px; font-size: 15px; }
+.top nav a { color: var(--cream); text-decoration: none; padding: 10px 0; }
+.top nav a:hover { color: var(--turquoise); }
+
+h1, h2, h3 { font-family: var(--display); color: var(--white); margin: 0; }
+.hero { margin: 24px 0 96px; padding: clamp(48px, 8vw, 80px) clamp(28px, 5vw, 56px); border-radius: 36px; background: var(--burgundy); }
+.hero h1 { font-weight: 800; font-size: clamp(44px, 7vw, 84px); line-height: 0.98; letter-spacing: -0.035em; max-width: 760px; }
+.hero p { margin: 24px 0 0; font-size: 20px; line-height: 1.55; color: var(--rose); max-width: 600px; }
+
+section h2 { font-weight: 700; font-size: 34px; }
+.apps { padding-bottom: 96px; }
+.apps h2 { margin-bottom: 28px; }
+.app { background: var(--midnight); border-radius: 28px; padding: clamp(24px, 4vw, 36px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
+.app img { width: 132px; height: 132px; border-radius: 30px; flex: none; }
+.app div { flex: 999 1 420px; min-width: 0; }
+.app h3 { font-weight: 700; font-size: 30px; }
+.app p { margin: 12px 0 0; font-size: 17px; color: var(--soft); }
+.app ul { margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.app li { font-size: 13px; color: var(--cream); border: 1px solid #3A4466; border-radius: 999px; padding: 4px 12px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 22px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 24px; font-weight: 600; text-decoration: none; }
+.btn.solid { background: var(--turquoise); color: var(--ink); }
+.btn.solid:hover { background: var(--white); color: var(--ink); }
+.btn.line { border: 1.5px solid var(--turquoise); color: var(--cream); }
+.btn.line:hover { background: var(--turquoise); color: var(--ink); }
+.more { margin: 20px 0 0; font-size: 15px; color: var(--muted); }
+
+.split { display: flex; flex-wrap: wrap; gap: 48px; }
+.split h2 { flex: 1 1 240px; }
+.split div { flex: 999 1 520px; min-width: 0; font-size: 18px; line-height: 1.65; color: var(--soft); }
+.split p { margin: 0 0 16px; }
+.split p:last-child { margin-bottom: 0; }
+.about { padding: 72px 0; border-top: 1px solid var(--rule); }
+.contact { margin-bottom: 72px; padding: clamp(32px, 5vw, 56px); border-radius: 28px; background: var(--burgundy); }
+.contact p { color: var(--rose); }
+.contact a { font-size: 22px; font-weight: 600; word-break: break-word; }
+
+footer { padding: 32px 0 48px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Hambasy Studios, home"><b>hambasy<span>.</span></b><small>studios</small></a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Small, useful apps, made with care.</h1>
+      <p>Hambasy Studios is an independent studio making apps that help families and communities do things together.</p>
+    </section>
+
+    <section class="apps" id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">Apps</h2>
+      <article class="app">
+        <img src="/img/quran-baanto-icon.webp" alt="Quran Baanto app icon" width="132" height="132">
+        <div>
+          <h3>Quran Baanto</h3>
+          <p>Share out a khatm across your family. Everyone claims their paras, ticks them off as they read, and you all finish together. Free on Android.</p>
+          <ul aria-label="Features">
+            <li>Monthly khatm</li>
+            <li>One-time khatm</li>
+            <li>Amal counts</li>
+            <li>Reading circles</li>
+            <li>Uthmani and Indo-Pak script</li>
+          </ul>
+          <div class="buttons">
+            <a class="btn solid" href="https://quran-baanto.netlify.app/">Visit the app's site</a>
+            <a class="btn line" href="https://quran-baanto.netlify.app/download/">Download for Android</a>
+          </div>
+        </div>
+      </article>
+      <p class="more">More apps are on the way.</p>
+    </section>
+
+    <section class="about split" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div>
+        <p>Hambasy Studios is run by Muhammad Hamza, a student developer. Each app starts from a real problem in everyday life, and is designed to be simple enough for the whole family to use.</p>
+        <p>No sign-ups where they aren't needed, no selling your data, and ads only when you choose to watch them.</p>
+      </div>
+    </section>
+
+    <section class="contact split" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div>
+        <p>Questions, feedback or a bug to report? Email and you'll hear back.</p>
+        <a href="mailto:hamzaabbashabib@gmail.com">hamzaabbashabib@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Hambasy Studios</span>
+    <a href="https://the1hamzaa.github.io/quran-baanto/privacy-policy.html">Quran Baanto privacy policy</a>
+  </footer>
+</div>
+</body>
+</html>

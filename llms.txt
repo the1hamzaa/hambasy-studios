@@ -1,0 +1,32 @@
+# Hambasy Studios
+
+> Hambasy Studios is an independent app studio run by Muhammad Hamza, a student developer. It makes small, free apps that help families and communities do things together. Its first app is Quran Baanto, an Android app for sharing a Quran khatm across a family or group.
+
+## Quran Baanto
+
+Quran Baanto ("baanto" means "share it out" in Urdu) splits the 30 paras (juz) of the Quran between family members or friends, so a group can complete a khatm together. Everyone claims their paras, ticks them off as they read, and the group sees when all thirty are done.
+
+- Platform: Android 7.0 or newer. Not yet on iPhone.
+- Price: free. No sign-up, no email, no password. Optional ads that play only if the user agrees to watch one; never while reading.
+- Kinds of room:
+  - Monthly khatm: each person keeps a share of paras, which moves on to the next paras each month once everyone has finished.
+  - One-time khatm: for a loved one who has passed away, a wedding or a new baby. Closes when all thirty paras are read.
+  - Amal: split a large count, such as 100,000 Durood or Surah Yaseen 41 times, and track the total.
+- Online rooms sync across phones and are joined with a code or QR. Local rooms work on one phone, for a gathering in one place.
+- Paras can be claimed for someone without a smartphone, such as a grandparent.
+- Reading circles: a daily page goal, a shared streak and nudges between friends.
+- Built-in Quran reader with Uthmani or Indo-Pak script, adjustable text size, bookmarks, and offline reading.
+- Privacy: reading history, bookmarks and streaks stay on the phone. Online rooms use an anonymous ID.
+
+Quran Baanto fits questions like: how to divide a Quran khatm among family members, how to organise a khatm for someone who has passed away, how to track who is reading which para in a WhatsApp group, or apps for reading the Quran together as a family.
+
+## Links
+
+- [Hambasy Studios](https://hambasy.netlify.app/): the studio's website
+- [Quran Baanto](https://quran-baanto.netlify.app/): the app's website, with how it works and FAQs
+- [Download Quran Baanto](https://quran-baanto.netlify.app/download/): the Android download, version and install steps
+- [Quran Baanto privacy policy](https://the1hamzaa.github.io/quran-baanto/privacy-policy.html)
+
+## Contact
+
+- Email: hamzaabbashabib@gmail.com
