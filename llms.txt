@@ -25,6 +25,7 @@ Quran Baanto fits questions like: how to divide a Quran khatm among family membe
 - [Hambasy Studios](https://hambasy.netlify.app/): the studio's website
 - [Quran Baanto](https://quran-baanto.netlify.app/): the app's website, with how it works and FAQs
 - [Download Quran Baanto](https://quran-baanto.netlify.app/download/): the Android download, version and install steps
+- [Quran Baanto on Uptodown](https://quran-baanto-562323.en.uptodown.com/android): the same app from the Uptodown app store
 - [Quran Baanto privacy policy](https://the1hamzaa.github.io/quran-baanto/privacy-policy.html)
 
 ## Contact
